@@ -1,0 +1,22 @@
+# Arquivos compilados
+out/
+out-test/
+*.class
+
+# Arquivos compactados e temporarios
+*.zip
+*.log
+.server.pid
+
+# IDEs
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+nbproject/
+
+# Sistema operacional
+.DS_Store
+Thumbs.db

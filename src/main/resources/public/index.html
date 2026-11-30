@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Gerenciador de Tarefas</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="topo">
+    <div class="topo-conteudo">
+        <h1>Gerenciador de Tarefas</h1>
+        <p>Organize, priorize e conclua suas atividades.</p>
+    </div>
+</header>
+
+<main class="conteudo">
+    <section class="painel">
+        <h2>Nova tarefa</h2>
+        <form id="form-tarefa" autocomplete="off">
+            <label for="titulo">Título *</label>
+            <input id="titulo" name="titulo" type="text" maxlength="120" required
+                   placeholder="Ex.: Estudar para a prova de testes">
+
+            <label for="descricao">Descrição</label>
+            <textarea id="descricao" name="descricao" maxlength="500" rows="2"
+                      placeholder="Detalhes opcionais sobre a tarefa"></textarea>
+
+            <label class="checkbox">
+                <input type="checkbox" id="prioridade" name="prioridade">
+                Marcar como prioridade
+            </label>
+
+            <button type="submit" class="primario">Cadastrar tarefa</button>
+            <p id="mensagem" class="mensagem" role="status" hidden></p>
+        </form>
+    </section>
+
+    <section class="painel">
+        <div class="barra-titulo">
+            <h2>Tarefas</h2>
+            <nav class="abas" id="abas" aria-label="Filtrar por situação">
+                <button type="button" data-filtro="PENDENTE" class="ativa">Pendentes</button>
+                <button type="button" data-filtro="FINALIZADA">Finalizadas</button>
+                <button type="button" data-filtro="CANCELADA">Canceladas</button>
+                <button type="button" data-filtro="TODAS">Todas</button>
+            </nav>
+        </div>
+
+        <div class="pesquisa">
+            <input id="busca" type="search"
+                   placeholder="Pesquisar por título, descrição, id ou status...">
+            <select id="filtro-prioridade" aria-label="Filtrar por prioridade">
+                <option value="">Todas as prioridades</option>
+                <option value="true">Somente prioritárias</option>
+                <option value="false">Somente normais</option>
+            </select>
+            <button type="button" id="limpar" class="secundario">Limpar</button>
+        </div>
+
+        <p id="contador" class="contador"></p>
+        <ul id="lista-tarefas" class="lista"></ul>
+        <p id="vazio" class="vazio" hidden>Nenhuma tarefa encontrada.</p>
+    </section>
+</main>
+
+<script src="/app.js"></script>
+</body>
+</html>
