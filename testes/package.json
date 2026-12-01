@@ -1,0 +1,14 @@
+{
+  "name": "testes-sistema-playwright",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "powershell -NoProfile -ExecutionPolicy Bypass -File ../build.ps1 -SemTestes && playwright test",
+    "test:ui": "playwright test --ui",
+    "report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.1"
+  }
+}
