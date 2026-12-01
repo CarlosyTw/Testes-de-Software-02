@@ -50,14 +50,17 @@ O script compila a aplicação e inicia o servidor. Encerre com `Ctrl+C`.
 
 ## Testes
 
-Os testes automatizados serão adicionados pela equipe em `src/test/java`.
-
-Enquanto não houver testes, `compilar.bat` (ou `.\build.ps1`) apenas compila a aplicação.
-Quando os testes forem adicionados, o mesmo script compila e executa tudo com JUnit 5:
+Os testes automatizados estao em `src/test/java` e sao executados por
+`compilar.bat` (ou `.\build.ps1`) com JUnit 5:
 
 ```powershell
 .\compilar.bat
 ```
+
+A suíte inclui testes unitários de modelo, repositório, serviço, exceções e
+serialização JSON, além de testes de integração que sobem o `TarefaServer`
+de verdade e fazem requisições HTTP reais contra a API (`/api/tarefas` e
+rotas de ação).
 
 Se o jar do JUnit não estiver em `lib/`, o script baixa automaticamente do Maven Central
 na primeira execução com testes.
