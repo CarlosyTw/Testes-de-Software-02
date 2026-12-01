@@ -1,5 +1,12 @@
 # Gerenciador de Tarefas
 
+## Participantes
+
+- Carlos Henrique Dantas Melo
+- Carlos Victor Anselmo Reis
+- Francisco Vitor Ferreira de Araújo
+- Nycollas Vinicius Rodrigues Grangeiro
+
 Trabalho prático de **Testes de Software**: aplicação web em Java para gerenciar tarefas,
 com interface web e API HTTP.
 
